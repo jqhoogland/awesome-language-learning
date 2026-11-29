@@ -2,4 +2,6 @@
 
 See [All Language Resources](https://www.alllanguageresources.com/resources/thai).
 
-Please file a PR if you'd like to see this page not empty!
+## Script and reading
+
+- [tukkae](https://tukkae.app/) - Free web app for learning to read Thai: alphabet with writing animations, visual tone rules, quizzes and short graded texts.
