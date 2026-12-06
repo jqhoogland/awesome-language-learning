@@ -14,6 +14,7 @@ Awesome *free* resources for learning languages, from word lists, to images, pro
 - [r/languagelearning](https://www.reddit.com/r/languagelearning/wiki/index): Reddit's language-learning subreddit.
 - [cstrobbe](https://cstrobbe.gitlab.io/languagelearning/)
 - [LearnALanguage.com](https://www.learnalanguage.com/): Reference for vocabulary, phrases, and courses.
+- [Word Ladder Game](https://getwordladder.com/): Free, ad-free daily word ladder & word chain vocabulary puzzles with a 5-language solver (EN, ES, DE, FR, PT).
 - [OpenCulture](https://www.openculture.com/freelanguagelessons): A portal to hundreds of other sites.
 - ⌛️ [Learn Any Language](https://learnanylanguage.fandom.com/wiki/Learn_Any_Language): A community wiki
 - ⌛️ [So you want to learn a language](https://sites.google.com/site/soyouwanttolearnalanguage/home): Lots of asian languages, but not maintained since 2014.
