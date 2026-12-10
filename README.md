@@ -42,6 +42,7 @@ Awesome *free* resources for learning languages, from word lists, to images, pro
 ## 📥 Input
 - 💰 [Language Reactor](https://www.languagereactor.com): A browser extension to investigate subtitles on YouTube, Netflix, and more. 
 - 💰 [ReadLang](https://readlang.com/): Similar to Language Reactor but geared more to written resources. With a built-in flashcard system.
+- 💰 [Library of Alexandria](https://libraryofalexandria.com/pages/learn-languages): 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial. Read any two languages side by side.
 - [Language Input](https://www.languageinput.com/): A layer on top of Youtube with subtitles you can interrogate
 - [Eja.tv](https://eja.tv/): Watch international TV channels from anywhere.
 
