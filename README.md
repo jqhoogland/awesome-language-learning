@@ -44,6 +44,7 @@ Awesome *free* resources for learning languages, from word lists, to images, pro
 - 💰 [ReadLang](https://readlang.com/): Similar to Language Reactor but geared more to written resources. With a built-in flashcard system.
 - [Language Input](https://www.languageinput.com/): A layer on top of Youtube with subtitles you can interrogate
 - [Eja.tv](https://eja.tv/): Watch international TV channels from anywhere.
+- 💰 [Shumok](https://shumok.app/): Graded stories for German, French, Spanish, Italian and English, read aloud with word highlighting. Click a word for its meaning in context and export saved words to Anki.
 
 ## 🗃 Flashcards
 
