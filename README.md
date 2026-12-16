@@ -51,6 +51,7 @@ Awesome *free* resources for learning languages, from word lists, to images, pro
 - 💰 [Memrise](https://www.memrise.com/)
 - 💰 [Quizlet](https://quizlet.com/)
 - [conjugio](https://conjugio.com/): practice verb conjugations
+- 💰 [Word Atlas (Ciguang)](https://github.com/designfuchen/word-atlas): 7,298 illustrated academic English words (free CC BY 4.0 open-source dataset + offline FSRS-6 iOS app)
 
 ## 💱 Exchange
 
