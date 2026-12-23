@@ -44,6 +44,7 @@ Awesome *free* resources for learning languages, from word lists, to images, pro
 - 💰 [ReadLang](https://readlang.com/): Similar to Language Reactor but geared more to written resources. With a built-in flashcard system.
 - [Language Input](https://www.languageinput.com/): A layer on top of Youtube with subtitles you can interrogate
 - [Eja.tv](https://eja.tv/): Watch international TV channels from anywhere.
+- 💰 [Beeblio](https://beebl.io/): Generates graded stories, dialogues, and articles based on your known vocabulary, with inline translations and audio. Saved words go into spaced repetition. Paste your own text to grade or simplify it to your level.
 
 ## 🗃 Flashcards
 
