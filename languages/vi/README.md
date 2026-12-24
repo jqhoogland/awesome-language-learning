@@ -2,4 +2,5 @@
 
 See [All Language Resources](https://www.alllanguageresources.com/resources/vietnamese).
 
-Please file a PR if you'd like to see this page not empty!
+## Pronunciation & Tones
+- [Đúng Chưa? Vietnamese Tone Chart](https://dungchua.app/vietnamese-tones/tone-marks-and-diacritics) - Free, no-signup browser audio chart covering Vietnamese tone marks, diacritics, and minimal pairs with separate Hanoi 6-tone and Saigon 5-tone baselines.
