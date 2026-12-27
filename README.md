@@ -27,6 +27,7 @@ Awesome *free* resources for learning languages, from word lists, to images, pro
 - ⌛️ [Yojik](https://fsi-languages.yojik.eu/): A compilation of Foreign Service Institute (FSI), Defense Language Institute (DLI), & Peace-Corps courses (and then some!)
 - [CoffeeBreak Languages](https://coffeebreaklanguages.com/): Audio-based listen-and-repeat.
 - [Language Transfer](https://www.languagetransfer.org/): Audio-based listen-and-repeat.
+- 💰 [Lingo Arena](https://lingo-arena.com/): Language-learning app for English and French (CEFR A1-C2) and Japanese (JLPT N5-N1), with level-matched vocabulary and grammar practice, AI explanations for every question, listening, speaking, reading and writing practice, and real-time conversation with corrections.
 
 ## 📚 Dictionaries
 - [Wiktionary](https://www.wiktionary.org/)
