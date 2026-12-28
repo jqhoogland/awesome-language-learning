@@ -44,6 +44,7 @@ Awesome *free* resources for learning languages, from word lists, to images, pro
 - 💰 [ReadLang](https://readlang.com/): Similar to Language Reactor but geared more to written resources. With a built-in flashcard system.
 - [Language Input](https://www.languageinput.com/): A layer on top of Youtube with subtitles you can interrogate
 - [Eja.tv](https://eja.tv/): Watch international TV channels from anywhere.
+- [LinguaMiner](https://github.com/thecopybookhare-cmd/lingua-miner): Click a word in the subtitles to get an Anki card with the scene, the voice and a translation. Works with your own videos and, with its Chrome extension, over Netflix and most web players. 13 languages, runs on your own computer, open source.
 
 ## 🗃 Flashcards
 
