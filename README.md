@@ -44,6 +44,7 @@ Awesome *free* resources for learning languages, from word lists, to images, pro
 - 💰 [ReadLang](https://readlang.com/): Similar to Language Reactor but geared more to written resources. With a built-in flashcard system.
 - [Language Input](https://www.languageinput.com/): A layer on top of Youtube with subtitles you can interrogate
 - [Eja.tv](https://eja.tv/): Watch international TV channels from anywhere.
+- [Luthier](https://joyslog.top/luthier/en/): An open-source book reader for Mac, iPad and iPhone. Tap a word in an EPUB to look it up, and mark how well you know it.
 
 ## 🗃 Flashcards
 
