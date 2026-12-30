@@ -40,7 +40,8 @@ Awesome *free* resources for learning languages, from word lists, to images, pro
 - [conjugio](https://conjugio.com/): also for verb conjugations
 
 ## 📥 Input
-- 💰 [Language Reactor](https://www.languagereactor.com): A browser extension to investigate subtitles on YouTube, Netflix, and more. 
+- 💰 [Language Reactor](https://www.languagereactor.com): A browser extension to investigate subtitles on YouTube, Netflix, and more.
+- 💰 [KoeSub](https://koesub.meikaze.org/): Chrome/Edge/Brave extension for YouTube, Netflix, and Amazon Prime Video that turns messy, unpunctuated, `[Music]`-spammed CC auto-captions into clean bilingual subtitles; matches subtitle tracks and locks drifted timing in 3 seconds by voice for episodes missing captions (plus local SRT/ASS); includes drag-select lookup & contextual follow-up Q&A on both original and translated lines, blur blind listening, and Anki export. Free native dual subs & local SRT; optional Pro AI tier.
 - 💰 [ReadLang](https://readlang.com/): Similar to Language Reactor but geared more to written resources. With a built-in flashcard system.
 - [Language Input](https://www.languageinput.com/): A layer on top of Youtube with subtitles you can interrogate
 - [Eja.tv](https://eja.tv/): Watch international TV channels from anywhere.
